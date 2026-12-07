@@ -1,10 +1,11 @@
 #!/bin/bash
-#SBATCH --job-name=pqk
+#SBATCH --job-name=pqkcapstone
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=16G
-#SBATCH --time=02:00:00
+#SBATCH --partition=el8-rpi
+#SBATCH --time=04:00:00
 #SBATCH --output=slurm-%j.out
 #SBATCH --error=slurm-%j.err
 

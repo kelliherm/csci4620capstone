@@ -1,1 +1,5 @@
+# Slurm files
+slurm-*.out
+slurm-*.err
+
 credentials.json
