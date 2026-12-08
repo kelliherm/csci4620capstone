@@ -1,0 +1,13 @@
+name: csci4620capstone
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - qiskit
+  - qiskit-ibm-runtime
+  - packaging
+  - pandas
+  - scikit-learn
+  - tqdm
+  - matplotlib
