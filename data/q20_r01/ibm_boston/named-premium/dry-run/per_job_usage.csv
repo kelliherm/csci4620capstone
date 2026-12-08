@@ -1,0 +1,1 @@
+split,index,job_id,batch_id,status,estimated_ru,estimated_qpu_seconds,submitted_at_utc,estimated_at_utc,error_type

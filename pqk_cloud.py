@@ -44,6 +44,25 @@ def write_csv(path, rows, fields):
         tmp.unlink(missing_ok=True)
 
 
+def is_usage_auth_failure(exc):
+    # This endpoint is called before the job POST. Only this exact failure
+    # is safe to retry without reconciling an uncertain remote submission.
+    message = str(exc)
+    return (
+        type(exc).__name__ == "IBMNotAuthorizedError"
+        and "401" in message
+        and "/api/v1/instances/usage" in message
+    )
+
+
+def reconnect(account, backend_name):
+    from qiskit_ibm_runtime import QiskitRuntimeService
+    from pqk_common import account_service
+
+    service = account_service(account, QiskitRuntimeService)
+    return service, service.backend(backend_name)
+
+
 def collect_usage(job):
     # Result is randomized by design. Discard it, and never archive projections.
     job.result()
@@ -172,16 +191,46 @@ def run_cloud(
     def submit(split, index, mode):
         circuit_dir = run / "circuits" / f"{split}_{index:04d}"
         pubs = load_pubs(circuit_dir)
-        estimator = make_estimator(
-            circuit_dir,
-            split,
-            mode,
-            [DRY_TAG, config_id(m["num_qubits"], m["feature_map"]["reps"])],
-        )
-        state["inflight"] = {"split": split, "index": index, "started_at_utc": utcnow()}
-        write_json(path, state)
-        job = estimator.run(pubs, dry_run=True)
-        batch_id = getattr(mode, "session_id", None)
+        nonlocal service, backend
+        for attempt in range(2):
+            # Always individual job mode, never a physical-backend batch.
+            estimator = make_estimator(
+                circuit_dir,
+                split,
+                backend,
+                [DRY_TAG, config_id(m["num_qubits"], m["feature_map"]["reps"])],
+            )
+            state["inflight"] = {
+                "split": split,
+                "index": index,
+                "started_at_utc": utcnow(),
+            }
+            write_json(path, state)
+            try:
+                job = estimator.run(pubs, dry_run=True)
+                break
+            except Exception as exc:
+                if not is_usage_auth_failure(exc):
+                    raise  # Ambiguous failures retain the in-flight marker.
+                # The usage preflight failed before job creation, so no job
+                # ID exists for this attempt. Persist that fact before retry.
+                state.setdefault("rejected_preflights", []).append(
+                    {
+                        **state["inflight"],
+                        "error_type": type(exc).__name__,
+                        "http_status": 401,
+                    }
+                )
+                state["inflight"] = None
+                write_json(path, state)
+                if attempt:
+                    raise
+                print(
+                    "IBM usage authentication failed; reconnecting once with the saved account.",
+                    flush=True,
+                )
+                service, backend = reconnect(m["account_alias"], m["backend"])
+        batch_id = None
         entry = {
             "split": split,
             "index": index,
@@ -204,13 +253,13 @@ def run_cloud(
             pending = [i for s, i, _ in rows if s == split and (s, i) not in known]
             if not pending:
                 continue
-            if split == "demo":
-                for index in pending:
-                    submit(split, index, backend)
-            else:
-                with Batch(backend=backend) as batch:
-                    for index in pending:
-                        submit(split, index, batch)
+            # Use individual job mode for all dry runs. Runtime redirects the
+            # real backend to its mock counterpart; a batch tied to the real
+            # backend can reject that redirected job (HTTP 400, code 1373).
+            # Keep the real backend for target validation, and dry_run=True
+            # in submit(). Do not open a real-backend batch here.
+            for index in pending:
+                submit(split, index, backend)
         if not args.dry_run_submit_only:
             for entry in state["jobs"]:
                 if entry.get("status") == "estimated":

@@ -1,0 +1,48 @@
+{
+  "bound": {
+    "register_qubits": 10,
+    "active_gate_qubits": 10,
+    "depth": 16,
+    "size": 94,
+    "two_qubit_depth": 8,
+    "two_qubit_gates": 36,
+    "gate_counts": {
+      "p": 38,
+      "cx": 36,
+      "h": 20,
+      "barrier": 3
+    }
+  },
+  "simplified": {
+    "register_qubits": 10,
+    "active_gate_qubits": 10,
+    "depth": 20,
+    "size": 132,
+    "two_qubit_depth": 8,
+    "two_qubit_gates": 36,
+    "gate_counts": {
+      "u3": 96,
+      "cz": 36,
+      "barrier": 3
+    }
+  },
+  "isa": {
+    "register_qubits": 120,
+    "active_gate_qubits": 10,
+    "depth": 42,
+    "size": 268,
+    "two_qubit_depth": 8,
+    "two_qubit_gates": 36,
+    "gate_counts": {
+      "rz": 124,
+      "sx": 92,
+      "cz": 36,
+      "x": 16,
+      "barrier": 3
+    }
+  },
+  "compile_wall_seconds": 0.11319308099336922,
+  "compile_cpu_seconds": 0.11373048599999436,
+  "bare_isa_duration_seconds": 1.536e-06,
+  "process_peak_rss_kib_linux": 306496
+}

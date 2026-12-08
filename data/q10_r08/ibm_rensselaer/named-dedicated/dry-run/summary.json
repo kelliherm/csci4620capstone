@@ -1,0 +1,16 @@
+{
+  "qubits": 10,
+  "reps": 8,
+  "backend": "ibm_rensselaer",
+  "account_alias": "dedicated",
+  "planned_jobs": 246,
+  "submitted_dry_jobs": 246,
+  "estimated_jobs": 246,
+  "complete": true,
+  "estimated_ru": 371.146596,
+  "estimated_qpu_seconds": 22386.0,
+  "partial_estimated_ru": 371.146596,
+  "partial_estimated_qpu_seconds": 22386.0,
+  "source": "IBM cloud dry-run job.usage(partial=False, resource_units=True)",
+  "note": "No QPU execution; estimates are not a reservation or a spending limit."
+}

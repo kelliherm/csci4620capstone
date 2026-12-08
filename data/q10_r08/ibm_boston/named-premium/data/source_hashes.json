@@ -1,0 +1,7 @@
+{
+  "source": "https://raw.githubusercontent.com/Qiskit/documentation/main/datasets/tutorials/pqk",
+  "sha256": {
+    "train_data.csv": "224573da78935b2e4461199d4f2e66b5161bc401b425650d8616e099a920e67d",
+    "test_data.csv": "426a6e0e5478c0e33693388ad4749ed30e3223b77ff2a810dfe4e23541ba857a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "resilience": {
+    "measure_mitigation": true,
+    "zne_mitigation": true,
+    "zne": {
+      "noise_factors": [
+        1,
+        3,
+        5
+      ],
+      "amplifier": "gate_folding",
+      "extrapolated_noise_factors": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "return_all_extrapolated": true,
+      "return_unextrapolated": true
+    }
+  },
+  "twirling": {
+    "num_randomizations": 300,
+    "shots_per_randomization": 100,
+    "strategy": "active-accum"
+  }
+}

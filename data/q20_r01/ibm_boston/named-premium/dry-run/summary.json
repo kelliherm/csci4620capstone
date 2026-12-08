@@ -1,0 +1,16 @@
+{
+  "qubits": 20,
+  "reps": 1,
+  "backend": "ibm_boston",
+  "account_alias": "premium",
+  "planned_jobs": 246,
+  "submitted_dry_jobs": 0,
+  "estimated_jobs": 0,
+  "complete": false,
+  "estimated_ru": null,
+  "estimated_qpu_seconds": null,
+  "partial_estimated_ru": null,
+  "partial_estimated_qpu_seconds": null,
+  "source": "IBM cloud dry-run job.usage(partial=False, resource_units=True)",
+  "note": "No QPU execution; estimates are not a reservation or a spending limit."
+}

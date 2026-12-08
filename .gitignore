@@ -2,4 +2,17 @@
 slurm-*.out
 slurm-*.err
 
+# Python files
+__pycache__/
+.venv/
+
+# Large quantum circuit files
+*.qpy
+
+# Raw quantum runtime results
+**/results/**
+!**/results/**/
+!**/results/**/projections.npy
+!**/results/**/metrics.json
+
 credentials.json
