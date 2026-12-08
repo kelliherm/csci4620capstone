@@ -94,3 +94,35 @@ sbatch run-pqk.slurm \
     --backend ibm_boston \
     --resume
 ```
+
+## Retrieving Jobs
+
+Once the quantum hardware jobs have completed, the following commands are used
+to retrieve the results, perform the classical analysis, and generate the
+corresponding figures. The retrieval scripts use the same arguments as the
+submission scripts to locate the saved manifests and job IDs.
+
+```bash
+sbatch run-pqk.slurm tutorial-retrieve.py --account dedicated --backend ibm_rensselaer
+sbatch run-pqk.slurm tutorial-retrieve.py --account premium --backend ibm_boston
+sbatch run-pqk.slurm \
+    depth-retrieve.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account dedicated \
+    --backend ibm_rensselaer
+sbatch run-pqk.slurm \
+    depth-retrieve.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account premium \
+    --backend ibm_boston
+```
+
+If some of the quantum hardware jobs are still running, the `--completed-only`
+argument can be appended to retrieve only completed jobs. The retrieval commands
+can be executed again to retrieve the remaining results without downloading
+previously cached results.
+
+The `--offline` argument can also be appended to repeat the classical analysis
+using previously retrieved results without connecting to IBM Quantum.
