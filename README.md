@@ -25,7 +25,15 @@ conda install -c conda-forge tqdm
 conda install -c conda-forge matplotlib
 ```
 
-The then finish the setup of Qiskit, execute the `setup.py` script. This requires an additional file called `credentials.json`, which stores your API key and two different CRNs. The file has the following format:
+Alternatively, the `environment.yml` file can be used to install the required dependencies.
+
+```bash
+conda env update --file environment.yml
+```
+
+The then finish the setup of Qiskit, execute the `setup.py` script. This requires an
+additional file called `credentials.json`, which stores your API key and two different CRNs.
+The file has the following format:
 
 ```json
 {
@@ -34,4 +42,55 @@ The then finish the setup of Qiskit, execute the `setup.py` script. This require
     "CSCI-4620": "CRN_FOR_PREMIUM_INSTANCE_GOES_HERE",
     "CSCI-4620-dedicated": "CRN_FOR_DEDICATED_INSTANCE_GOES_HERE"
 }
+```
+
+## Executing Jobs
+
+Slurm is used to run jobs on the AiMOS supercomputer, which is then responsible for
+sending jobs to the target quantum backend. We do all of the computation through Slurm
+to keep heavy computation off the front-end nodes.
+
+We start with a dry run of the jobs that we want to run, which creates all of the required
+circuits, saves them, and creates resource estimates of the jobs should they be run on
+quantum hardware. The first two commands are a basic tutorial, while the second set of
+commands run a full sweep across a range of qubit sizes and repetitions.
+
+```bash
+sbatch run-pqk.slurm tutorial-submit.py --account dedicated --backend ibm_rensselaer --dry-run
+sbatch run-pqk.slurm tutorial-submit.py --account premium --backend ibm_boston --dry-run
+sbatch run-pqk.slurm \
+    depth-submit.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account dedicated \
+    --backend ibm_rensselaer \
+    --dry-run
+sbatch run-pqk.slurm \
+    depth-submit.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account premium \
+    --backend ibm_boston \
+    --dry-run
+```
+
+To then execute on an actual quantum backend, we use the following:
+
+```bash
+sbatch run-pqk.slurm tutorial-submit.py --account dedicated --backend ibm_rensselaer --resume
+sbatch run-pqk.slurm tutorial-submit.py --account premium --backend ibm_boston --resume
+sbatch run-pqk.slurm \
+    depth-submit.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account dedicated \
+    --backend ibm_rensselaer \
+    --resume
+sbatch run-pqk.slurm \
+    depth-submit.py \
+    --qubits 10 20 40 60 \
+    --reps 1 2 4 8 24 \
+    --account premium \
+    --backend ibm_boston \
+    --resume
 ```

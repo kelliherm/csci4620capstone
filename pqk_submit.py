@@ -239,7 +239,7 @@ def load_pubs(folder):
 def source_data(args):
     source = args.dataset_dir or (args.data_root / "_source")
     source.mkdir(parents=True, exist_ok=True)
-    with file_lock(source / ".source.lock"):
+    with file_lock(source / ".source.lock", wait=True):
         for filename in ("train_data.csv", "test_data.csv"):
             dest = source / filename
             if not dest.exists():

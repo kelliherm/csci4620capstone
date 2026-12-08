@@ -99,17 +99,23 @@ def file_hash(path):
 
 
 @contextlib.contextmanager
-def file_lock(path):
-    # Advisory Linux/POSIX lock; released even if Slurm kills the process.
+def file_lock(path, wait=False):
     import fcntl
 
     with path.open("a") as f:
         try:
-            fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            flags = fcntl.LOCK_EX
+
+            if not wait:
+                flags |= fcntl.LOCK_NB
+
+            fcntl.flock(f, flags)
+
         except BlockingIOError:
             raise RuntimeError(
                 f"Experiment is locked by another process: {path}"
             ) from None
+
         try:
             yield
         finally:
