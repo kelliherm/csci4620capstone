@@ -1,0 +1,49 @@
+{
+  "geometric_separation_tutorial_infinity_norm": 2.5797263000428554,
+  "sqrt_training_count": 13.114877048604,
+  "classical_model_complexity": 1.35782292664573,
+  "quantum_model_complexity": 1.9596672396670645,
+  "geometric_norm_note": "Matches tutorial code: maximum absolute row sum, not operator spectral norm.",
+  "quantum": {
+    "best_params": {
+      "C": 14.0,
+      "gamma": 1.0
+    },
+    "cv_weighted_f1": 0.5702379629314615,
+    "test_accuracy": 0.6216216216216216,
+    "test_weighted_f1": 0.6207869634340223,
+    "confusion_matrix": [
+      [
+        20,
+        15
+      ],
+      [
+        13,
+        26
+      ]
+    ]
+  },
+  "classical": {
+    "best_params": {
+      "C": 10.75,
+      "gamma": 0.04
+    },
+    "cv_weighted_f1": 0.782954076367389,
+    "test_accuracy": 0.7432432432432432,
+    "test_weighted_f1": 0.7422569816936014,
+    "confusion_matrix": [
+      [
+        29,
+        6
+      ],
+      [
+        13,
+        26
+      ]
+    ]
+  },
+  "analysis_wall_seconds": 16.77631499999552,
+  "analysis_cpu_seconds": 11.578125,
+  "analysis_cpu_note": "Parent process CPU time only; parallel grid-search worker CPU time not included.",
+  "gpu_used": false
+}
