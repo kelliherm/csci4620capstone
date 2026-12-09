@@ -1,0 +1,2 @@
+qubits,reps,backend,account_alias,planned_jobs,submitted_dry_jobs,estimated_jobs,complete,estimated_ru,estimated_qpu_seconds,partial_estimated_ru,partial_estimated_qpu_seconds
+60,4,ibm_rensselaer,dedicated,246,246,246,True,364.274094,21894.0,364.274094,21894.0

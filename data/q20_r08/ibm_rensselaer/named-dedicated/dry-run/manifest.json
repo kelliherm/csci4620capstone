@@ -1874,1512 +1874,2079 @@
       "index": 57,
       "job_id": "dcc724o290vc7394rf1g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:23.637616+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:23.637616+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:21.437501+00:00"
     },
     {
       "split": "train",
       "index": 58,
       "job_id": "dcc7252hqbjc73abp8eg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:24.341670+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:24.341670+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:21.913739+00:00"
     },
     {
       "split": "train",
       "index": 59,
       "job_id": "dcc7250290vc7394rf30",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:25.056641+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:25.056641+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:22.443434+00:00"
     },
     {
       "split": "train",
       "index": 60,
       "job_id": "dcc725ftgevs73f07e80",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:25.756371+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:25.756371+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:22.944769+00:00"
     },
     {
       "split": "train",
       "index": 61,
       "job_id": "dcc725ko4aoc73ffdb8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:26.378156+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:26.378156+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:23.406432+00:00"
     },
     {
       "split": "train",
       "index": 62,
       "job_id": "dcc725ko4aoc73ffdba0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:27.066450+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:27.066450+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:23.944572+00:00"
     },
     {
       "split": "train",
       "index": 63,
       "job_id": "dcc725vtgevs73f07e90",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:27.788538+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:27.788538+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:24.383991+00:00"
     },
     {
       "split": "train",
       "index": 64,
       "job_id": "dcc7262hqbjc73abp8h0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:28.484630+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:28.484630+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:24.826774+00:00"
     },
     {
       "split": "train",
       "index": 65,
       "job_id": "dcc7267tgevs73f07e9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:29.149140+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:29.149140+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:25.301362+00:00"
     },
     {
       "split": "train",
       "index": 66,
       "job_id": "dcc726co4aoc73ffdbbg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:29.807558+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:29.807558+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:25.734688+00:00"
     },
     {
       "split": "train",
       "index": 67,
       "job_id": "dcc726ko4aoc73ffdbc0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:30.534593+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:30.534593+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:26.134119+00:00"
     },
     {
       "split": "train",
       "index": 68,
       "job_id": "dcc726o290vc7394rf70",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:31.258889+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:31.258889+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:26.555086+00:00"
     },
     {
       "split": "train",
       "index": 69,
       "job_id": "dcc726qhqbjc73abp8jg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:32.031253+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:32.031253+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:26.960982+00:00"
     },
     {
       "split": "train",
       "index": 70,
       "job_id": "dcc7272hqbjc73abp8k0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:32.677479+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:32.677479+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:27.374633+00:00"
     },
     {
       "split": "train",
       "index": 71,
       "job_id": "dcc727co4aoc73ffdbe0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:33.359951+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:33.359951+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:27.896204+00:00"
     },
     {
       "split": "train",
       "index": 72,
       "job_id": "dcc7278290vc7394rf80",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:33.961501+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:33.961501+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:28.388312+00:00"
     },
     {
       "split": "train",
       "index": 73,
       "job_id": "dcc727g290vc7394rf8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:34.596207+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:34.596207+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:28.880966+00:00"
     },
     {
       "split": "train",
       "index": 74,
       "job_id": "dcc727o290vc7394rf9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:35.276062+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:35.276062+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:29.323975+00:00"
     },
     {
       "split": "train",
       "index": 75,
       "job_id": "dcc727so4aoc73ffdbfg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:35.955119+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:35.955119+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:29.741448+00:00"
     },
     {
       "split": "train",
       "index": 76,
       "job_id": "dcc7284o4aoc73ffdbg0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:36.615776+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:36.615776+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:30.181423+00:00"
     },
     {
       "split": "train",
       "index": 77,
       "job_id": "dcc728ftgevs73f07ed0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:37.305537+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:37.305537+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:30.644801+00:00"
     },
     {
       "split": "train",
       "index": 78,
       "job_id": "dcc7288290vc7394rfag",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:37.948341+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:37.948341+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:31.053122+00:00"
     },
     {
       "split": "train",
       "index": 79,
       "job_id": "dcc728ntgevs73f07ee0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:38.596751+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:38.596751+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:31.506334+00:00"
     },
     {
       "split": "train",
       "index": 80,
       "job_id": "dcc728o290vc7394rfb0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:39.353716+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:39.353716+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:31.906845+00:00"
     },
     {
       "split": "train",
       "index": 81,
       "job_id": "dcc728so4aoc73ffdbh0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:40.106453+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:40.106453+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:32.308341+00:00"
     },
     {
       "split": "train",
       "index": 82,
       "job_id": "dcc7294o4aoc73ffdbhg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:40.901987+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:40.901987+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:32.742632+00:00"
     },
     {
       "split": "train",
       "index": 83,
       "job_id": "dcc729co4aoc73ffdbi0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:41.521951+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:41.521951+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:33.142072+00:00"
     },
     {
       "split": "train",
       "index": 84,
       "job_id": "dcc729ftgevs73f07efg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:42.192925+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:42.192925+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:33.700413+00:00"
     },
     {
       "split": "train",
       "index": 85,
       "job_id": "dcc729g290vc7394rfcg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:42.825267+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:42.825267+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:34.077218+00:00"
     },
     {
       "split": "train",
       "index": 86,
       "job_id": "dcc729so4aoc73ffdbk0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:43.533078+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:43.533078+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:34.478199+00:00"
     },
     {
       "split": "train",
       "index": 87,
       "job_id": "dcc72a0290vc7394rfdg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:44.222754+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:44.222754+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:34.878284+00:00"
     },
     {
       "split": "train",
       "index": 88,
       "job_id": "dcc72a7tgevs73f07eh0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:44.905378+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:44.905378+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:35.290143+00:00"
     },
     {
       "split": "train",
       "index": 89,
       "job_id": "dcc72aftgevs73f07ehg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:45.619279+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:45.619279+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:35.763655+00:00"
     },
     {
       "split": "train",
       "index": 90,
       "job_id": "dcc72ako4aoc73ffdbl0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:46.517710+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:46.517710+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:36.204813+00:00"
     },
     {
       "split": "train",
       "index": 91,
       "job_id": "dcc72ako4aoc73ffdblg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:47.174503+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:47.174503+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:36.619647+00:00"
     },
     {
       "split": "train",
       "index": 92,
       "job_id": "dcc72aqhqbjc73abp8og",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:47.875309+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:47.875309+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:37.024311+00:00"
     },
     {
       "split": "train",
       "index": 93,
       "job_id": "dcc72b0290vc7394rfeg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:48.585941+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:48.585941+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:37.497442+00:00"
     },
     {
       "split": "train",
       "index": 94,
       "job_id": "dcc72bahqbjc73abp8p0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:49.310810+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:49.310810+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:37.986490+00:00"
     },
     {
       "split": "train",
       "index": 95,
       "job_id": "dcc72bahqbjc73abp8qg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:49.973475+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:49.973475+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:38.390259+00:00"
     },
     {
       "split": "train",
       "index": 96,
       "job_id": "dcc72bg290vc7394rfg0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:50.669853+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:50.669853+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:38.795434+00:00"
     },
     {
       "split": "train",
       "index": 97,
       "job_id": "dcc72bqhqbjc73abp8r0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:51.309214+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:51.309214+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:39.276367+00:00"
     },
     {
       "split": "train",
       "index": 98,
       "job_id": "dcc72bo290vc7394rfgg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:51.985280+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:51.985280+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:39.713280+00:00"
     },
     {
       "split": "train",
       "index": 99,
       "job_id": "dcc72c7tgevs73f07ejg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:52.649773+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:52.649773+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:40.138410+00:00"
     },
     {
       "split": "train",
       "index": 100,
       "job_id": "dcc72cco4aoc73ffdbn0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:53.366161+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:53.366161+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:40.669484+00:00"
     },
     {
       "split": "train",
       "index": 101,
       "job_id": "dcc72cco4aoc73ffdbog",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:54.038024+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:54.038024+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:41.119756+00:00"
     },
     {
       "split": "train",
       "index": 102,
       "job_id": "dcc72cko4aoc73ffdbp0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:54.735152+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:54.735152+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:41.565537+00:00"
     },
     {
       "split": "train",
       "index": 103,
       "job_id": "dcc72cqhqbjc73abp8ug",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:55.361486+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:55.361486+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:42.007096+00:00"
     },
     {
       "split": "train",
       "index": 104,
       "job_id": "dcc72cvtgevs73f07el0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:55.995565+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:55.995565+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:42.450474+00:00"
     },
     {
       "split": "train",
       "index": 105,
       "job_id": "dcc72d7tgevs73f07em0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:56.626679+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:56.626679+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:42.977529+00:00"
     },
     {
       "split": "train",
       "index": 106,
       "job_id": "dcc72dahqbjc73abp900",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:57.266666+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:57.266666+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:43.408291+00:00"
     },
     {
       "split": "train",
       "index": 107,
       "job_id": "dcc72dahqbjc73abp90g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:57.902703+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:57.902703+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:43.825186+00:00"
     },
     {
       "split": "train",
       "index": 108,
       "job_id": "dcc72dntgevs73f07emg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:58.755378+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:58.755378+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:44.241323+00:00"
     },
     {
       "split": "train",
       "index": 109,
       "job_id": "dcc72dvtgevs73f07eng",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:05:59.437805+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:05:59.437805+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:44.675777+00:00"
     },
     {
       "split": "train",
       "index": 110,
       "job_id": "dcc72dvtgevs73f07eog",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:00.076989+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:00.076989+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:45.153633+00:00"
     },
     {
       "split": "train",
       "index": 111,
       "job_id": "dcc72e2hqbjc73abp920",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:00.861972+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:00.861972+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:45.695117+00:00"
     },
     {
       "split": "train",
       "index": 112,
       "job_id": "dcc72eco4aoc73ffdbrg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:01.504744+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:01.504744+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:46.117684+00:00"
     },
     {
       "split": "train",
       "index": 113,
       "job_id": "dcc72e8290vc7394rfm0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:02.161757+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:02.161757+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:46.608667+00:00"
     },
     {
       "split": "train",
       "index": 114,
       "job_id": "dcc72eg290vc7394rfmg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:02.884293+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:02.884293+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:47.016418+00:00"
     },
     {
       "split": "train",
       "index": 115,
       "job_id": "dcc72eso4aoc73ffdbt0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:03.559543+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:03.559543+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:47.464356+00:00"
     },
     {
       "split": "train",
       "index": 116,
       "job_id": "dcc72f0290vc7394rfng",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:04.243145+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:04.243145+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:47.902993+00:00"
     },
     {
       "split": "train",
       "index": 117,
       "job_id": "dcc72f2hqbjc73abp940",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:04.919796+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:04.919796+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:48.395750+00:00"
     },
     {
       "split": "train",
       "index": 118,
       "job_id": "dcc72fahqbjc73abp950",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:05.611958+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:05.611958+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:48.907298+00:00"
     },
     {
       "split": "train",
       "index": 119,
       "job_id": "dcc72fihqbjc73abp95g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:06.342904+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:06.342904+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:49.372319+00:00"
     },
     {
       "split": "train",
       "index": 120,
       "job_id": "dcc72fg290vc7394rfpg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:07.023673+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:07.023673+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:49.797347+00:00"
     },
     {
       "split": "train",
       "index": 121,
       "job_id": "dcc72fo290vc7394rfq0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:07.676617+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:07.676617+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:50.250327+00:00"
     },
     {
       "split": "train",
       "index": 122,
       "job_id": "dcc72g0290vc7394rfr0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:08.365250+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:08.365250+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:50.793792+00:00"
     },
     {
       "split": "train",
       "index": 123,
       "job_id": "dcc72gahqbjc73abp970",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:09.191229+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:09.191229+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:51.284260+00:00"
     },
     {
       "split": "train",
       "index": 124,
       "job_id": "dcc72gftgevs73f07eu0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:09.897927+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:09.897927+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:51.688989+00:00"
     },
     {
       "split": "train",
       "index": 125,
       "job_id": "dcc72gko4aoc73ffdc00",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:10.554617+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:10.554617+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:52.116536+00:00"
     },
     {
       "split": "train",
       "index": 126,
       "job_id": "dcc72gvtgevs73f07ev0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:11.173352+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:11.173352+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:52.949562+00:00"
     },
     {
       "split": "train",
       "index": 127,
       "job_id": "dcc72gso4aoc73ffdc10",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:11.765625+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:11.765625+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:53.426235+00:00"
     },
     {
       "split": "train",
       "index": 128,
       "job_id": "dcc72h4o4aoc73ffdc1g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:12.385576+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:12.385576+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:53.917191+00:00"
     },
     {
       "split": "train",
       "index": 129,
       "job_id": "dcc72h4o4aoc73ffdc20",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:13.017527+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:13.017527+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:54.432340+00:00"
     },
     {
       "split": "train",
       "index": 130,
       "job_id": "dcc72hahqbjc73abp99g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:13.797455+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:13.797455+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:54.894373+00:00"
     },
     {
       "split": "train",
       "index": 131,
       "job_id": "dcc72hihqbjc73abp9a0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:14.449811+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:14.449811+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:55.415246+00:00"
     },
     {
       "split": "train",
       "index": 132,
       "job_id": "dcc72hntgevs73f07f10",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:15.090706+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:15.090706+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:55.877564+00:00"
     },
     {
       "split": "train",
       "index": 133,
       "job_id": "dcc72ho290vc7394rftg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:15.823279+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:15.823279+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:56.309762+00:00"
     },
     {
       "split": "train",
       "index": 134,
       "job_id": "dcc72i2hqbjc73abp9ag",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:16.480757+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:16.480757+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:56.729268+00:00"
     },
     {
       "split": "train",
       "index": 135,
       "job_id": "dcc72i4o4aoc73ffdc3g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:17.142848+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:17.142848+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:57.167852+00:00"
     },
     {
       "split": "train",
       "index": 136,
       "job_id": "dcc72iahqbjc73abp9c0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:17.813008+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:17.813008+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:57.657808+00:00"
     },
     {
       "split": "train",
       "index": 137,
       "job_id": "dcc72intgevs73f07f2g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:18.517330+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:18.517330+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:58.237681+00:00"
     },
     {
       "split": "train",
       "index": 138,
       "job_id": "dcc72ig290vc7394rfv0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:19.149068+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:19.149068+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:58.641262+00:00"
     },
     {
       "split": "train",
       "index": 139,
       "job_id": "dcc72io290vc7394rg00",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:19.797480+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:19.797480+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:59.116669+00:00"
     },
     {
       "split": "train",
       "index": 140,
       "job_id": "dcc72j2hqbjc73abp9dg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:20.472322+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:20.472322+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:02:59.616818+00:00"
     },
     {
       "split": "train",
       "index": 141,
       "job_id": "dcc72j0290vc7394rg10",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:21.171922+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:21.171922+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:00.052893+00:00"
     },
     {
       "split": "train",
       "index": 142,
       "job_id": "dcc72jco4aoc73ffdc5g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:21.845753+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:21.845753+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:00.545333+00:00"
     },
     {
       "split": "train",
       "index": 143,
       "job_id": "dcc72jihqbjc73abp9e0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:22.521080+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:22.521080+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:00.971917+00:00"
     },
     {
       "split": "train",
       "index": 144,
       "job_id": "dcc72jvtgevs73f07f4g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:23.211073+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:23.211073+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:01.533300+00:00"
     },
     {
       "split": "train",
       "index": 145,
       "job_id": "dcc72jvtgevs73f07f6g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:23.917404+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:23.917404+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:01.999044+00:00"
     },
     {
       "split": "train",
       "index": 146,
       "job_id": "dcc72k0290vc7394rg2g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:24.644326+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:24.644326+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:02.537736+00:00"
     },
     {
       "split": "train",
       "index": 147,
       "job_id": "dcc72kco4aoc73ffdc7g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:25.302088+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:25.302088+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:02.966591+00:00"
     },
     {
       "split": "train",
       "index": 148,
       "job_id": "dcc72k8290vc7394rg3g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:25.965870+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:25.965870+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:03.442557+00:00"
     },
     {
       "split": "train",
       "index": 149,
       "job_id": "dcc72kko4aoc73ffdc8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:26.724959+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:26.724959+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:03.833746+00:00"
     },
     {
       "split": "train",
       "index": 150,
       "job_id": "dcc72kso4aoc73ffdc90",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:27.381694+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:27.381694+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:04.310477+00:00"
     },
     {
       "split": "train",
       "index": 151,
       "job_id": "dcc72kso4aoc73ffdc9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:28.055253+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:28.055253+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:04.796676+00:00"
     },
     {
       "split": "train",
       "index": 152,
       "job_id": "dcc72l0290vc7394rg4g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:28.752318+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:28.752318+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:05.256810+00:00"
     },
     {
       "split": "train",
       "index": 153,
       "job_id": "dcc72lftgevs73f07f8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:29.414157+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:29.414157+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:05.718609+00:00"
     },
     {
       "split": "train",
       "index": 154,
       "job_id": "dcc72l8290vc7394rg6g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:30.054391+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:30.054391+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:06.236882+00:00"
     },
     {
       "split": "train",
       "index": 155,
       "job_id": "dcc72lko4aoc73ffdcag",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:30.783468+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:30.783468+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:06.721498+00:00"
     },
     {
       "split": "train",
       "index": 156,
       "job_id": "dcc72lvtgevs73f07f9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:31.485902+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:31.485902+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:07.200592+00:00"
     },
     {
       "split": "train",
       "index": 157,
       "job_id": "dcc72lo290vc7394rg7g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:32.156023+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:32.156023+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:07.610329+00:00"
     },
     {
       "split": "train",
       "index": 158,
       "job_id": "dcc72m4o4aoc73ffdcc0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:32.837540+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:32.837540+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:08.081540+00:00"
     },
     {
       "split": "train",
       "index": 159,
       "job_id": "dcc72mahqbjc73abp9j0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:33.478680+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:33.478680+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:08.521629+00:00"
     },
     {
       "split": "train",
       "index": 160,
       "job_id": "dcc72mahqbjc73abp9jg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:34.112862+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:34.112862+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:08.994574+00:00"
     },
     {
       "split": "train",
       "index": 161,
       "job_id": "dcc72mg290vc7394rg8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:34.740152+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:34.740152+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:09.472475+00:00"
     },
     {
       "split": "train",
       "index": 162,
       "job_id": "dcc72mo290vc7394rg9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:35.362344+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:35.362344+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:09.958387+00:00"
     },
     {
       "split": "train",
       "index": 163,
       "job_id": "dcc72mqhqbjc73abp9l0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:35.978129+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:35.978129+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:10.420912+00:00"
     },
     {
       "split": "train",
       "index": 164,
       "job_id": "dcc72n0290vc7394rgag",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:36.605445+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:36.605445+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:10.875710+00:00"
     },
     {
       "split": "train",
       "index": 165,
       "job_id": "dcc72n8290vc7394rgbg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:37.275316+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:37.275316+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:11.331865+00:00"
     },
     {
       "split": "train",
       "index": 166,
       "job_id": "dcc72n8290vc7394rgc0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:37.881098+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:37.881098+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:11.750463+00:00"
     },
     {
       "split": "train",
       "index": 167,
       "job_id": "dcc72nihqbjc73abp9n0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:38.578303+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:38.578303+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:12.179918+00:00"
     },
     {
       "split": "train",
       "index": 168,
       "job_id": "dcc72no290vc7394rgdg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:39.277377+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:39.277377+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:12.583239+00:00"
     },
     {
       "split": "train",
       "index": 169,
       "job_id": "dcc72nvtgevs73f07ff0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:39.958764+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:39.958764+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:12.979098+00:00"
     },
     {
       "split": "train",
       "index": 170,
       "job_id": "dcc72o0290vc7394rgf0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:40.645058+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:40.645058+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:13.400377+00:00"
     },
     {
       "split": "train",
       "index": 171,
       "job_id": "dcc72oahqbjc73abp9p0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:42.458823+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:42.458823+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:13.804351+00:00"
     },
     {
       "split": "test",
       "index": 0,
       "job_id": "dcc72ontgevs73f07fg0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:43.105215+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:43.105215+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:14.266943+00:00"
     },
     {
       "split": "test",
       "index": 1,
       "job_id": "dcc72oo290vc7394rgh0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:43.751481+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:43.751481+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:14.684780+00:00"
     },
     {
       "split": "test",
       "index": 2,
       "job_id": "dcc72p7tgevs73f07fh0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:44.401756+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:44.401756+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:15.123897+00:00"
     },
     {
       "split": "test",
       "index": 3,
       "job_id": "dcc72p0290vc7394rgig",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:45.031157+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:45.031157+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:15.592602+00:00"
     },
     {
       "split": "test",
       "index": 4,
       "job_id": "dcc72pftgevs73f07fi0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:45.703222+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:45.703222+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:16.055830+00:00"
     },
     {
       "split": "test",
       "index": 5,
       "job_id": "dcc72pntgevs73f07fj0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:46.651073+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:46.651073+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:16.484815+00:00"
     },
     {
       "split": "test",
       "index": 6,
       "job_id": "dcc72po290vc7394rgl0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:47.348764+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:47.348764+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:16.917100+00:00"
     },
     {
       "split": "test",
       "index": 7,
       "job_id": "dcc72po290vc7394rglg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:47.962045+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:47.962045+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:17.372316+00:00"
     },
     {
       "split": "test",
       "index": 8,
       "job_id": "dcc72q7tgevs73f07fkg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:48.624977+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:48.624977+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:17.836091+00:00"
     },
     {
       "split": "test",
       "index": 9,
       "job_id": "dcc72qahqbjc73abp9s0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:49.314469+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:49.314469+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:18.400060+00:00"
     },
     {
       "split": "test",
       "index": 10,
       "job_id": "dcc72q8290vc7394rgng",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:49.883367+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:49.883367+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:18.822212+00:00"
     },
     {
       "split": "test",
       "index": 11,
       "job_id": "dcc72qntgevs73f07fl0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:50.480140+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:50.480140+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:19.287502+00:00"
     },
     {
       "split": "test",
       "index": 12,
       "job_id": "dcc72qntgevs73f07fmg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:51.134572+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:51.134572+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:19.749894+00:00"
     },
     {
       "split": "test",
       "index": 13,
       "job_id": "dcc72qvtgevs73f07fng",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:51.709723+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:51.709723+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:20.200113+00:00"
     },
     {
       "split": "test",
       "index": 14,
       "job_id": "dcc72r0290vc7394rgpg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:52.244212+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:52.244212+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:20.693088+00:00"
     },
     {
       "split": "test",
       "index": 15,
       "job_id": "dcc72r0290vc7394rgq0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:52.820820+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:52.820820+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:21.125567+00:00"
     },
     {
       "split": "test",
       "index": 16,
       "job_id": "dcc72rftgevs73f07fpg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:53.394726+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:53.394726+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:21.639690+00:00"
     },
     {
       "split": "test",
       "index": 17,
       "job_id": "dcc72rco4aoc73ffdcmg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:53.941552+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:53.941552+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:22.048126+00:00"
     },
     {
       "split": "test",
       "index": 18,
       "job_id": "dcc72rg290vc7394rgrg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:54.520684+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:54.520684+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:22.479982+00:00"
     },
     {
       "split": "test",
       "index": 19,
       "job_id": "dcc72rntgevs73f07fr0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:55.079416+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:55.079416+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:22.899306+00:00"
     },
     {
       "split": "test",
       "index": 20,
       "job_id": "dcc72rvtgevs73f07frg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:55.641764+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:55.641764+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:23.326330+00:00"
     },
     {
       "split": "test",
       "index": 21,
       "job_id": "dcc72s7tgevs73f07fs0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:56.215235+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:56.215235+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:23.776641+00:00"
     },
     {
       "split": "test",
       "index": 22,
       "job_id": "dcc72s0290vc7394rgsg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:56.819938+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:56.819938+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:24.274833+00:00"
     },
     {
       "split": "test",
       "index": 23,
       "job_id": "dcc72sahqbjc73abpa0g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:57.409710+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:57.409710+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:24.719108+00:00"
     },
     {
       "split": "test",
       "index": 24,
       "job_id": "dcc72sco4aoc73ffdcp0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:57.975595+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:57.975595+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:25.183382+00:00"
     },
     {
       "split": "test",
       "index": 25,
       "job_id": "dcc72sko4aoc73ffdcpg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:58.614552+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:58.614552+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:25.630445+00:00"
     },
     {
       "split": "test",
       "index": 26,
       "job_id": "dcc72sso4aoc73ffdcq0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:59.194805+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:59.194805+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:26.058657+00:00"
     },
     {
       "split": "test",
       "index": 27,
       "job_id": "dcc72sqhqbjc73abpa2g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:06:59.850892+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:06:59.850892+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:26.487120+00:00"
     },
     {
       "split": "test",
       "index": 28,
       "job_id": "dcc72t2hqbjc73abpa3g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:00.476762+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:00.476762+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:26.887204+00:00"
     },
     {
       "split": "test",
       "index": 29,
       "job_id": "dcc72t4o4aoc73ffdcr0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:01.104607+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:01.104607+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:27.303440+00:00"
     },
     {
       "split": "test",
       "index": 30,
       "job_id": "dcc72tftgevs73f07fv0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:01.754597+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:01.754597+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:27.819826+00:00"
     },
     {
       "split": "test",
       "index": 31,
       "job_id": "dcc72tko4aoc73ffdcs0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:02.428429+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:02.428429+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:28.291205+00:00"
     },
     {
       "split": "test",
       "index": 32,
       "job_id": "dcc72tihqbjc73abpa5g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:03.004156+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:03.004156+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:28.704799+00:00"
     },
     {
       "split": "test",
       "index": 33,
       "job_id": "dcc72to290vc7394rgv0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:03.614559+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:03.614559+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:29.183044+00:00"
     },
     {
       "split": "test",
       "index": 34,
       "job_id": "dcc72u7tgevs73f07g1g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:04.221365+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:04.221365+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:29.706855+00:00"
     },
     {
       "split": "test",
       "index": 35,
       "job_id": "dcc72u2hqbjc73abpa70",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:04.874582+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:04.874582+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:30.273699+00:00"
     },
     {
       "split": "test",
       "index": 36,
       "job_id": "dcc72uftgevs73f07g20",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:05.543012+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:05.543012+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:30.728398+00:00"
     },
     {
       "split": "test",
       "index": 37,
       "job_id": "dcc72uahqbjc73abpa7g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:06.138384+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:06.138384+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:31.148584+00:00"
     },
     {
       "split": "test",
       "index": 38,
       "job_id": "dcc72ug290vc7394rh1g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:06.758326+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:06.758326+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:31.681056+00:00"
     },
     {
       "split": "test",
       "index": 39,
       "job_id": "dcc72uo290vc7394rh20",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:07.374560+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:07.374560+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:32.104867+00:00"
     },
     {
       "split": "test",
       "index": 40,
       "job_id": "dcc72uvtgevs73f07g3g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:07.963087+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:07.963087+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:32.584052+00:00"
     },
     {
       "split": "test",
       "index": 41,
       "job_id": "dcc72v7tgevs73f07g4g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:08.665016+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:08.665016+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:33.088568+00:00"
     },
     {
       "split": "test",
       "index": 42,
       "job_id": "dcc72vahqbjc73abpaag",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:09.270590+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:09.270590+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:33.553226+00:00"
     },
     {
       "split": "test",
       "index": 43,
       "job_id": "dcc72vco4aoc73ffdd0g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:09.913832+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:09.913832+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:34.033449+00:00"
     },
     {
       "split": "test",
       "index": 44,
       "job_id": "dcc72vg290vc7394rh40",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:10.504165+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:10.504165+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:34.811335+00:00"
     },
     {
       "split": "test",
       "index": 45,
       "job_id": "dcc72vg290vc7394rh50",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:11.062470+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:11.062470+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:35.333441+00:00"
     },
     {
       "split": "test",
       "index": 46,
       "job_id": "dcc72vo290vc7394rh5g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:11.677400+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:11.677400+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:35.961568+00:00"
     },
     {
       "split": "test",
       "index": 47,
       "job_id": "dcc7307tgevs73f07g70",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:12.226135+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:12.226135+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:36.494693+00:00"
     },
     {
       "split": "test",
       "index": 48,
       "job_id": "dcc7307tgevs73f07g7g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:12.893116+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:12.893116+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:36.983550+00:00"
     },
     {
       "split": "test",
       "index": 49,
       "job_id": "dcc730co4aoc73ffdd5g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:13.477811+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:13.477811+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:37.441341+00:00"
     },
     {
       "split": "test",
       "index": 50,
       "job_id": "dcc7308290vc7394rh6g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:14.094534+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:14.094534+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:37.927660+00:00"
     },
     {
       "split": "test",
       "index": 51,
       "job_id": "dcc730g290vc7394rh70",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:14.681017+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:14.681017+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:38.383896+00:00"
     },
     {
       "split": "test",
       "index": 52,
       "job_id": "dcc730vtgevs73f07g9g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:15.262787+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:15.262787+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:38.916766+00:00"
     },
     {
       "split": "test",
       "index": 53,
       "job_id": "dcc730qhqbjc73abpae0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:15.854581+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:15.854581+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:39.350752+00:00"
     },
     {
       "split": "test",
       "index": 54,
       "job_id": "dcc7312hqbjc73abpafg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:16.464324+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:16.464324+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:39.776798+00:00"
     },
     {
       "split": "test",
       "index": 55,
       "job_id": "dcc7314o4aoc73ffdd7g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:17.082899+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:17.082899+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:40.193579+00:00"
     },
     {
       "split": "test",
       "index": 56,
       "job_id": "dcc7318290vc7394rh8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:17.706999+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:17.706999+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:40.665305+00:00"
     },
     {
       "split": "test",
       "index": 57,
       "job_id": "dcc731ntgevs73f07gc0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:18.279732+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:18.279732+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:41.096643+00:00"
     },
     {
       "split": "test",
       "index": 58,
       "job_id": "dcc731ihqbjc73abpah0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:18.860674+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:18.860674+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:41.555569+00:00"
     },
     {
       "split": "test",
       "index": 59,
       "job_id": "dcc731so4aoc73ffdd8g",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:19.472156+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:19.472156+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:41.981504+00:00"
     },
     {
       "split": "test",
       "index": 60,
       "job_id": "dcc731vtgevs73f07gdg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:20.213585+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:20.213585+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:42.509544+00:00"
     },
     {
       "split": "test",
       "index": 61,
       "job_id": "dcc7320290vc7394rhb0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:20.858969+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:20.858969+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:43.000688+00:00"
     },
     {
       "split": "test",
       "index": 62,
       "job_id": "dcc732co4aoc73ffdda0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:21.410370+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:21.410370+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:43.423985+00:00"
     },
     {
       "split": "test",
       "index": 63,
       "job_id": "dcc732ahqbjc73abpak0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:22.117644+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:22.117644+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:43.882556+00:00"
     },
     {
       "split": "test",
       "index": 64,
       "job_id": "dcc732ntgevs73f07gg0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:22.698986+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:22.698986+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:44.382878+00:00"
     },
     {
       "split": "test",
       "index": 65,
       "job_id": "dcc732o290vc7394rhd0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:23.423966+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:23.423966+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:44.870839+00:00"
     },
     {
       "split": "test",
       "index": 66,
       "job_id": "dcc732o290vc7394rhdg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:24.044581+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:24.044581+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:45.363614+00:00"
     },
     {
       "split": "test",
       "index": 67,
       "job_id": "dcc7330290vc7394rhe0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:24.682955+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:24.682955+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:46.036001+00:00"
     },
     {
       "split": "test",
       "index": 68,
       "job_id": "dcc733ahqbjc73abpal0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:25.282825+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:25.282825+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:46.517620+00:00"
     },
     {
       "split": "test",
       "index": 69,
       "job_id": "dcc733ftgevs73f07gk0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:25.885512+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:25.885512+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.50671,
+      "estimated_at_utc": "2026-12-09T01:03:47.109835+00:00"
     },
     {
       "split": "test",
       "index": 70,
       "job_id": "dcc733ntgevs73f07gkg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:26.564597+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:26.564597+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:47.530867+00:00"
     },
     {
       "split": "test",
       "index": 71,
       "job_id": "dcc733o290vc7394rhf0",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:27.179425+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:27.179425+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:48.051638+00:00"
     },
     {
       "split": "test",
       "index": 72,
       "job_id": "dcc733so4aoc73ffddeg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:27.764814+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:27.764814+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:48.512380+00:00"
     },
     {
       "split": "test",
       "index": 73,
       "job_id": "dcc7347tgevs73f07glg",
       "batch_id": null,
-      "status": "submitted",
-      "submitted_at_utc": "2026-12-08T21:07:28.482623+00:00"
+      "status": "estimated",
+      "submitted_at_utc": "2026-12-08T21:07:28.482623+00:00",
+      "estimated_qpu_seconds": 91.0,
+      "estimated_ru": 1.504406,
+      "estimated_at_utc": "2026-12-09T01:03:49.177917+00:00"
     }
   ],
   "batches": {},
