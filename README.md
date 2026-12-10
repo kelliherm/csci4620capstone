@@ -1,5 +1,9 @@
 # CSCI 4620 Capstone
 
+This repository lays out all of the files that were used during out capstone project
+for the course "Quantum Computer Organization" in Fall 2026 at RPI. For more information
+on the experiment which was run, take a look at the [final report](report.pdf).
+
 ## Installation Instructions
 
 The following instructions are applicable for use on the CCI AiMOS supercomputer,
